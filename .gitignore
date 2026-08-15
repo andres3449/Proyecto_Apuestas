@@ -3,6 +3,14 @@
 # dependencies
 node_modules/
 
+# Claude Code local/session files (personal, not shared)
+.claude/settings.local.json
+.claude/scheduled_tasks.lock
+
+# env
+.env
+server/data/*.sqlite
+
 # Expo
 .expo/
 dist/
